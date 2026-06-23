@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+geopandas
+libpysal
+esda
+spreg
+shap
+xgboost
+openpyxl

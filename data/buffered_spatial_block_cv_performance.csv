@@ -1,0 +1,4 @@
+﻿outcome,outcome_column,model,evaluation,CV_R2_mean,CV_R2_sd,CV_RMSE_mean,CV_RMSE_sd,CV_MAE_mean,CV_MAE_sd,train_n_mean,buffer_n_mean,test_n_mean,min_train_test_centroid_distance_m_min
+RU,PDMI_T_zscore,Random Forest,5-fold buffered spatial block CV; 5 km blocks; adjacent blocks excluded,0.3212462828830653,0.17124192155251888,0.7727460908729604,0.10679845884211142,0.5993694499501399,0.10283259995291798,390.8,1701.2,523.0,5268.723458488426
+EA,PDMI_O_zscore,Random Forest,5-fold buffered spatial block CV; 5 km blocks; adjacent blocks excluded,-0.11685915354103629,0.21958619016511444,1.0115850794077195,0.1668620675942464,0.8185161512448877,0.16203932826602202,390.8,1701.2,523.0,5268.723458488426
+UAG,PDMI,Random Forest,5-fold buffered spatial block CV; 5 km blocks; adjacent blocks excluded,-0.15159353390554897,0.15101835316067966,1.0787142785306758,0.06397050400865031,0.8360512534485391,0.05630056018858351,390.8,1701.2,523.0,5268.723458488426

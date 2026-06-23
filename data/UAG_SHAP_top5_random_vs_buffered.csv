@@ -1,0 +1,6 @@
+﻿rank,random_split_variable,random_split_variable_code,random_split_relative_importance_pct,buffered_block_cv_variable,buffered_block_cv_variable_code,buffered_block_cv_relative_importance_pct
+1,Building density,x_bld_den,21.072019995973502,Building density,x_bld_den,18.096774926064356
+2,Service accessibility (log),x_log_srv_norm,11.101444835315194,Distance to centre,x_d_center,11.707035365031448
+3,Syntax integration,x_integr,11.052017697602919,Educational attainment,x_edu_mean,9.333992278895225
+4,Road connectivity,x_road_conn,10.25152728789159,Service accessibility (log),x_log_srv_norm,9.20563524845697
+5,Working-age population share,x_pop15_59,9.279836542723878,Syntax integration,x_integr,8.36568543207749

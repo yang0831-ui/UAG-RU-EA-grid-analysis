@@ -1,0 +1,21 @@
+﻿metric,k=4,k=6,k=8 (main)
+RU Moran's I (p),0.808***,0.779***,0.752***
+EA Moran's I (p),0.660***,0.644***,0.635***
+UAG Moran's I (p),0.492***,0.453***,0.417***
+Bivariate I RU-lag(EA) (p),0.490***,0.484***,0.485***
+Spatial error lambda (p),0.699***,0.742***,0.786***
+Educational attainment sign,-n.s.,-n.s.,-n.s.
+Working-age population share sign,-*,-n.s.,-n.s.
+Building density sign,-***,-***,-***
+Road density sign,-n.s.,-n.s.,-n.s.
+POI functional mix sign,-***,-***,-***
+Intersection density (log) sign,-n.s.,-n.s.,-n.s.
+Road connectivity sign,-**,-*,-*
+Bus-stop density (log) sign,-n.s.,-n.s.,-n.s.
+Distance to metro (log) sign,+**,+*,+*
+Distance to centre sign,-n.s.,-n.s.,-n.s.
+Service accessibility (log) sign,-n.s.,-**,-**
+Syntax integration sign,+n.s.,+n.s.,+n.s.
+Syntax connectivity sign,-n.s.,-n.s.,-n.s.
+Streetscape PC1 sign,-**,-**,-**
+Streetscape PC2 sign,+*,+*,+*

@@ -1,0 +1,16 @@
+﻿Variable,Variable_Label,Group,Analysis_Source_Column,Raw_Source_Column,Transform_From_Raw_To_Analysis,Analysis_Mean_mu,Analysis_SD_sigma,Raw_Mean,Raw_SD,Raw_Min,Raw_Max,BackTransform_Note
+x_edu_mean,Educational attainment,G_demo,edu_mean,raw_edu_mean,identity,67.5504332527762,5.326682231669619,67.5504332527762,5.326682231669619,39.17296183590138,80.98212296921943,raw=analysis
+x_pop15_59,Working-age population share,G_demo,pop15_59,raw_pop15_59,identity,0.6534020058184168,0.0612329589224254,0.6534020058184168,0.0612329589224254,0.517161366313,0.933609958506,raw=analysis
+x_bld_den,Building density,G_5D,bld_den,raw_bld_den,identity,0.200977478272147,0.0930853592688185,0.200977478272147,0.0930853592688185,3.1132498763e-05,0.530569912211465,raw=analysis
+x_road_den,Road density,G_5D,road_den,raw_road_den,identity,5.199297329139039,2.426798281797049,5.199297329139039,2.426798281797049,0.01483605215727,17.77044330354354,raw=analysis
+x_poi_mix,POI functional mix,G_5D,poi_mix,raw_poi_mix,identity,1.3511496281699662,0.3485611024730001,1.3511496281699662,0.3485611024730001,0.0,1.767564882251923,raw=analysis
+x_log_int_den,Intersection density,G_5D,log_int_den,raw_int_den,log1p,2.3266190047427964,1.154767677054579,16.71434034416826,20.03493709719027,0.0,172.0,raw=expm1(analysis)
+x_road_conn,Road connectivity,G_5D,road_conn,raw_road_conn,identity,0.5888724748616067,0.3574789817310148,0.5888724748616067,0.3574789817310148,0.0,1.0,raw=analysis
+x_log_bus_den,Bus-stop density,G_5D,log_bus_den,raw_bus_den,log1p,1.5378145629793265,1.0535111892363018,6.216443594646272,5.826342661149911,0.0,44.0,raw=expm1(analysis)
+x_log_d_metro,Distance to metro,G_5D,log_d_metro,raw_d_metro,log1p,6.37536536226958,0.70332684568336,727.5690830707116,474.4267795615153,11.914044255118036,3335.6714769,raw=expm1(analysis)
+x_d_center,Distance to centre,G_5D,d_center,raw_d_center,identity,4532.009214147277,2076.539493436775,4532.009214147277,2076.539493436775,143.16318173449488,10114.0675516,raw=analysis
+x_log_srv_norm,Service accessibility,G_5D,log_srv_norm,raw_srv_norm,log1p,0.105347934746388,0.1004775470365788,0.1170594688373061,0.1231409715204226,0.0,1.0,raw=expm1(analysis)
+x_integr,Space-syntax integration,G_syntax,integr,raw_integr,identity,0.124022406340341,0.0090620203030245,0.124022406340341,0.0090620203030245,0.099249013625,0.14251032,raw=analysis
+x_connect,Space-syntax connectivity,G_syntax,connect,raw_connect,identity,4.2116921803976535,0.8614903359315733,4.2116921803976535,0.8614903359315733,1.0,8.0,raw=analysis
+x_street_pc1,Streetscape PC1,G_streetscape,x_street_pc1,,standardized_pc_score_only,6.7929515847045904e-18,0.9999999999999996,,,,,PCA score remains standardized
+x_street_pc2,Streetscape PC2,G_streetscape,x_street_pc2,,standardized_pc_score_only,1.3585903169409181e-17,0.9999999999999992,,,,,PCA score remains standardized
