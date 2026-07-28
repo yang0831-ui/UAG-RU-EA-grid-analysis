@@ -1,4 +1,4 @@
-# UAG/RU/EA grid-level analysis minimal release
+# UAG/RU/EA grid-level analysis release
 
 This is a lightweight GitHub release package for the Shanghai 500 m grid analysis.
 
